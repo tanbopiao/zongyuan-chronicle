@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/zongyuan-chronicle",
+  "title": "宗源编年史 时序记事册",
+  "description": "Chronicle MCP: append-only event log with range queries and chronological summaries. Pure stdlib.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/zongyuan-chronicle",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "zongyuan-chronicle",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/zongyuan-chronicle",
+    "source": "github"
+  }
+}

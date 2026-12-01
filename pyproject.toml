@@ -1,9 +1,36 @@
-[project]
-name = "zongyuan_chronicle"
-version = "0.1.0"
-description = "宗源编年史 · 时序记事册（编年有序，事件不湮）"
-requires-python = ">=3.9"
-
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
+
+[project]
+name = "zongyuan-chronicle"
+version = "0.1.0"
+description = "Chronicle MCP: append-only event log with range queries and chronological summaries. Pure stdlib."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "元极恒一 (tanbopiao)" }]
+keywords = ["mcp", "yuanshu", "daotong", "stdlib"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/tanbopiao/zongyuan-chronicle"
+Repository = "https://github.com/tanbopiao/zongyuan-chronicle"
+
+[project.scripts]
+zongyuan-chronicle-mcp = "zongyuan_chronicle.mcp:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["zongyuan_chronicle"]
