@@ -1,0 +1,9 @@
+[project]
+name = "zongyuan_chronicle"
+version = "0.1.0"
+description = "宗源编年史 · 时序记事册（编年有序，事件不湮）"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
