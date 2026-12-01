@@ -3,7 +3,7 @@
   "name": "io.github.tanbopiao/zongyuan-chronicle",
   "title": "宗源编年史 时序记事册",
   "description": "Chronicle MCP: append-only event log with range queries and chronological summaries. Pure stdlib.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/tanbopiao/zongyuan-chronicle",
   "packages": [
     {
