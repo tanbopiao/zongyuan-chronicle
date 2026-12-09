@@ -5,7 +5,7 @@
 
 ## English
 
-**zongyuan-chronicle** is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. 事件按序入册，追加不改；按起止期取事；编年摘要归并。 Pure Python standard library, zero dependencies, stdio transport.
+**Event Chronicle** (`zongyuan-chronicle`) is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. An append-only event log for agents — query by time range, get chronological summaries. 事件按序入册，追加不改；按起止期取事；编年摘要归并。 Pure Python standard library, zero dependencies, stdio transport.
 
 ### Install
 
