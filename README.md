@@ -5,6 +5,7 @@
 
 ## English
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 **Event Chronicle** (`zongyuan-chronicle`) is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. An append-only event log for agents — query by time range, get chronological summaries. 事件按序入册，追加不改；按起止期取事；编年摘要归并。 Pure Python standard library, zero dependencies, stdio transport.
 
 ### Install
@@ -76,3 +77,15 @@ from zongyuan_chronicle.core import chronicle, timeline, annal
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is zongyuan-chronicle?**
+宗源编年史 · 时序记事册 · zongyuan-chronicle (zongyuan-chronicle) — bash pip install zongyuan-chronicle. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
